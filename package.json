@@ -1,0 +1,9 @@
+{
+  "name": "focus-timer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "作業と休憩を切り替えるシンプルなフォーカスタイマー",
+  "scripts": {
+    "test": "node --test"
+  }
+}
